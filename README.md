@@ -2,6 +2,9 @@
 
 Portfolio website สำหรับนักพัฒนา Full-Stack Developer ที่ออกแบบด้วย Dark Theme สีส้ม-ดำที่ทันสมัยและสวยงาม
 
+<img width="1897" height="906" alt="image" src="https://github.com/user-attachments/assets/548ad542-4bcc-47db-bebe-b9227fa7d238" />
+
+
 ## 🎨 Features
 
 - ✨ Dark Theme with Orange Accent
